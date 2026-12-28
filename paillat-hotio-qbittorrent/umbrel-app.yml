@@ -4,7 +4,7 @@ name: "QBittorrent"
 tagline:  "QBittorrent + Wireguard"
 icon: https://upload.wikimedia.org/wikipedia/commons/6/66/New_qBittorrent_Logo.svg
 category: networking
-version: "1.0.0"
+version: "1.0.1"
 port: 8112
 permissions:
   - "STORAGE_DOWNLOADS"
@@ -17,7 +17,7 @@ submission: https://github.com/Paillat-dev/umbrel-app-store
 repo: https://github.com/Paillat-dev/umbrel-app-store
 support: https://github.com/Paillat-dev/umbrel-app-store/issues
 releaseNotes: >-
-  Disable init
+  Fix "Unauthorized" error when opening the web UI
 dependencies: []
 path: ""
 defaultUsername: ""
