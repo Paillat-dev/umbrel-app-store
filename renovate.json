@@ -1,0 +1,26 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "description": "PRs open on Monday and automerge on Friday. ghcr.io has no release timestamps, so minimumReleaseAge can't provide the delay.",
+  "schedule": ["* * * * 1"],
+  "automerge": true,
+  "automergeSchedule": ["* * * * 5"],
+  "platformAutomerge": false,
+  "ignoreTests": true,
+  "bumpVersions": [
+    {
+      "name": "umbrel app version",
+      "filePatterns": ["{{packageFileDir}}/umbrel-app.yml"],
+      "matchStrings": ["version: \"(?<version>[^\"]+)\""],
+      "bumpType": "{{#if isMajor}}major{{else}}{{#if isMinor}}minor{{else}}patch{{/if}}{{/if}}"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Only follow release-x.y.z tags; the digest is updated along with the version, not on every image rebuild",
+      "matchPackageNames": ["ghcr.io/hotio/qbittorrent"],
+      "versioning": "regex:^release-(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$",
+      "digest": { "enabled": false }
+    }
+  ]
+}

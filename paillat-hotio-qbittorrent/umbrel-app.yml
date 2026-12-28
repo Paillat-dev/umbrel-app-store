@@ -1,0 +1,25 @@
+manifestVersion: 1
+id: "paillat-hotio-qbittorrent"
+name: "QBittorrent"
+tagline:  "QBittorrent + Wireguard"
+icon: https://upload.wikimedia.org/wikipedia/commons/6/66/New_qBittorrent_Logo.svg
+category: networking
+version: "1.0.0"
+port: 8112
+permissions:
+  - "STORAGE_DOWNLOADS"
+description: >-
+  qBittorrent is a BitTorrent client programmed in C++ / Qt that uses libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg.
+developer: hotio
+website: https://github.com/hotio/qbittorrent
+submitter: Paillat-dev
+submission: https://github.com/Paillat-dev/umbrel-app-store
+repo: https://github.com/Paillat-dev/umbrel-app-store
+support: https://github.com/Paillat-dev/umbrel-app-store/issues
+releaseNotes: >-
+  Disable init
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+gallery: []
